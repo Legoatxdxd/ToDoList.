@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "hqkATYq0zBQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jovan\\source\\repos\\ToDoListProject\\ToDoListProject\\ToDoListProject.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jovan\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
